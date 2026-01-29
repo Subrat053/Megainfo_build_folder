@@ -1,0 +1,38 @@
+{
+  "files": {
+    "main.css": "/static/css/main.74dc7851.css",
+    "main.js": "/static/js/main.9c9f5ebb.js",
+    "static/js/453.b7629328.chunk.js": "/static/js/453.b7629328.chunk.js",
+    "static/media/hero-desktop.mp4": "/static/media/hero-desktop.cddb559444c2118ab781.mp4",
+    "static/media/SEO.png": "/static/media/SEO.b811c3b64e6a51774765.png",
+    "static/media/react.jpg": "/static/media/react.2417c9269f8380753a07.jpg",
+    "static/media/13-nyc.png": "/static/media/13-nyc.74291c608d230e8ffa31.png",
+    "static/media/9-sony-music.webp": "/static/media/9-sony-music.04abf2b71cdc781df91d.webp",
+    "static/media/logo-mega-infotech.png": "/static/media/logo-mega-infotech.ae6d36b14730b41fb925.png",
+    "static/media/brand.jpg": "/static/media/brand.90137763bb11cada4f3b.jpg",
+    "static/media/14-cardinal-health.png": "/static/media/14-cardinal-health.e454bda3b734a21ddecf.png",
+    "static/media/12--verizon.png": "/static/media/12--verizon.a977ab8ea88846d2ac2e.png",
+    "static/media/mobile.jpg": "/static/media/mobile.d8ebe01c8931cde6f65e.jpg",
+    "static/media/10-Vanguard.png": "/static/media/10-Vanguard.8df8545a86ff5d64e017.png",
+    "static/media/12-verizon.png": "/static/media/12-verizon.16a955737fbdc580fbb7.png",
+    "static/media/WEB.webp": "/static/media/WEB.5348593af8fca5354f2a.webp",
+    "static/media/2.png": "/static/media/2.01cdf93ae98f77a28af3.png",
+    "static/media/20-aa-insurrance.webp": "/static/media/20-aa-insurrance.30266bc5833434c71c79.webp",
+    "static/media/18-best-buy.png": "/static/media/18-best-buy.c3b179e56dcc486d66eb.png",
+    "static/media/8-Pennsylvania.jpg": "/static/media/8-Pennsylvania.4e8649ff99df1796bfb5.jpg",
+    "static/media/17-amex.jpg": "/static/media/17-amex.c9d193ff75ca84e676ce.jpg",
+    "static/media/7-evicore.png": "/static/media/7-evicore.9c1fe3d31853c90df42f.png",
+    "static/media/5.png": "/static/media/5.1db4a6572e57df1edec5.png",
+    "static/media/16-us-bank.png": "/static/media/16-us-bank.66c602eb2cbc77fdc6a6.png",
+    "static/media/6-ncdhhs.webp": "/static/media/6-ncdhhs.e210c426ef115f7bbde6.webp",
+    "static/media/1.webp": "/static/media/1.f58472e20bc807abdb0e.webp",
+    "index.html": "/index.html",
+    "main.74dc7851.css.map": "/static/css/main.74dc7851.css.map",
+    "main.9c9f5ebb.js.map": "/static/js/main.9c9f5ebb.js.map",
+    "453.b7629328.chunk.js.map": "/static/js/453.b7629328.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.74dc7851.css",
+    "static/js/main.9c9f5ebb.js"
+  ]
+}
